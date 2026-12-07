@@ -2,7 +2,7 @@
 
 [레포지토리 안내](README.ko.md) | [English](Course-Information.md) | [한국어](Course-Information.ko.md)
 
-> **최종 수정일:** 2026-11-27
+> **최종 수정일:** 2026-12-08
 
 ## 목차
 
@@ -150,30 +150,6 @@
 | 14주차 | 6/3, 6/5 | 배시 쉘 프로그래밍 | ch08 리눅스의 부팅과 종료<br>숙제15. root 암호 복구 |
 | 15주차 | 6/10, 6/12 | 시스템 관리 기초 | ch11 리눅스 유틸리티 이용하기 |
 | 16주차 | 6/17, 6/19 | 기말고사 | 기말고사<br>종강 |
-
-- 계획된 주제는 강의계획서의 주별 학습 내용을 따릅니다. 강의계획서는 1주차를 오리엔테이션으로, 시험 주차를 뺀 나머지 주차를 강의, 실습, 토의로 계획했습니다.
-- OT 자료의 강의 일정은 교재의 장 순서를 따라 1주차 리눅스 설치와 기본 사용법(1장), 2주차 디렉터리와 파일 사용법(2장), 3주차 문서 편집(3장), 4주차 셸 사용법(4장), 5주차 파일 접근 권한 관리(5장), 6주차 프로세스 관리(6장), 7주차 파일 시스템과 디스크 관리(7장), 8주차 중간고사, 9주차 리눅스의 부팅과 종료(8장), 10주차 소프트웨어 관리(9장), 11주차 사용자 관리(10장), 12주차 네트워크 설정(11장), 13주차 원격 접속과 FTP(12장), 14주차 DB 서버와 웹 서버(13장), 15주차 NFS와 삼바(14장), 16주차 기말고사로 계획했으며, 강의 진행에 따라 바뀔 수 있다고 밝혔습니다.
-- 실제로는 ch01부터 ch07까지 장 순서대로 다룬 뒤 ch10 사용자 관리, ch11 배시쉘 프로그래밍, ch08 리눅스의 부팅과 종료, ch11 리눅스 유틸리티 이용하기 순서로 다뤘습니다. OT 자료에 계획된 소프트웨어 관리(9장), 네트워크 설정(11장), 원격 접속과 FTP(12장), DB 서버와 웹 서버(13장), NFS와 삼바(14장)를 다룬 강의자료는 없습니다.
-- ch02 디렉터리와 파일 사용법 (2)는 3주차와 4주차에 걸쳐 다뤘고, ch07은 파일 시스템과 디스크 관리(10주차)와 디스크 관리 RAID(11주차)의 두 강의자료로 나뉘어 있습니다.
-- 8주차에 중간고사를 치렀고, 16주차에 기말고사를 치르고 종강했습니다.
-- 강의자료와 단원의 대응은 다음과 같습니다. 단원 목록은 [`Lecture-Notes` 색인](Lecture-Notes/README.ko.md)에 있습니다.
-  - `00.강의소개`: [`Week01`](Lecture-Notes/Week01_Course-Introduction/)
-  - `ch01 리눅스 설치와 기본 사용법`: Linux 기초는 [`Week01`](Lecture-Notes/Week01_Course-Introduction/)에, 터미널과 명령 사용법은 [`Week06`](Lecture-Notes/Week06_Shell-Usage/)에 정리했습니다. 가상 머신과 Ubuntu 설치는 실습 환경 구성 자료이므로 강의 노트를 만들지 않고 [2절](#2-수업-일정-및-형식)의 실습 환경에 적었습니다.
-  - `ch02 디렉터리와 파일 사용법 (1)`, `(2)`: [`Week03`](Lecture-Notes/Week03_Directory-and-File-Management-I/), [`Week04`](Lecture-Notes/Week04_Directory-and-File-Management-II/)
-  - `ch03 문서 편집`, `ch03 실습vi`: [`Week05`](Lecture-Notes/Week05_Vi-Editor/)
-  - `ch04 셸 사용법`: [`Week06`](Lecture-Notes/Week06_Shell-Usage/)
-  - `ch05 파일 접근 권한 관리`: [`Week07`](Lecture-Notes/Week07_File-Access-Permissions/)
-  - `ch06 프로세스 관리`: [`Week09`](Lecture-Notes/Week09_Process-Management/)
-  - `ch07 파일 시스템과 디스크 관리`: [`Week10`](Lecture-Notes/Week10_File-Systems/)
-  - `ch07 디스크 관리 RAID`: [`Week11`](Lecture-Notes/Week11_Disk-Management-and-RAID/)
-  - `ch10 사용자 관리`: [`Week12`](Lecture-Notes/Week12_User-Management/)
-  - `ch11 배시쉘 프로그래밍`: [`Week13`](Lecture-Notes/Week13_Bash-Shell-Programming/)
-  - `ch08 리눅스의 부팅과 종료`: [`Week14`](Lecture-Notes/Week14_Boot-and-Shutdown/)
-  - `ch11 리눅스 유틸리티 이용하기`: [`Week15`](Lecture-Notes/Week15_Linux-Utilities/)
-- [`Ch09`](Lecture-Notes/Ch09_Software-Management/)는 OT 자료 10주차의 소프트웨어 관리(교재 9장)와 강의계획서 10주차의 파일 아카이브와 압축 명령 익히기에 해당하는 주제이지만 수업에서 진행하지 않아 보충한 단원입니다.
-- [`Ch11`](Lecture-Notes/Ch11_Network-Configuration/)과 [`Ch12`](Lecture-Notes/Ch12_Remote-Access-and-FTP/)는 OT 자료 12주차의 네트워크 설정(교재 11장)과 13주차의 원격 접속과 FTP(교재 12장), 강의계획서 11주차의 인터넷과 통신 명령 익히기에 해당하는 주제이지만 수업에서 진행하지 않아 보충한 단원입니다.
-- `(팁) 우분투 원격접속`은 Ubuntu에서 `ifconfig`나 `ip addr`로 IP 주소를 확인하고 macOS 터미널에서 `ssh 사용자명@IP`로 접속하는 절차를 적은 자료로, 그 내용은 [2절](#2-수업-일정-및-형식)의 실습 환경에 적었습니다.
-- `실습숙제.배시쉘 프로그래밍`은 숙제14(bash shell 프로그래밍)의 과제 설명 자료입니다. 숙제14는 root 셸에서 `./user.sh user.txt`로 실행하는 bash 셸 스크립트 `user.sh`를 만들어, `user.txt`에 적힌 사용자 이름(예: `user01`, `user02`, `tmskim`, `u01`, `u02`)으로 계정을 만들고 각 사용자의 홈 디렉터리에 폴더 `사용자이름.d1`과 그 안의 빈 파일 `1`, `2`, `3`, `4`, `5`, 폴더 `사용자이름.d2`와 그 안의 빈 파일 `a`, `b`, `c`, `d`, `e`를 만드는 과제이며(예: `user01.d1`, `user01.d2`), 소스 코드와 실행 내용을 ppt로 만들어 제출합니다. 13주차의 예제 스크립트 묶음(`ex.sh`)과 15주차의 실습 파일 묶음(`lab.util`)을 정리한 실습 스크립트는 [`Coursework` 색인](Coursework/README.ko.md)의 `Lab13`, `Lab15`에 있습니다.
 
 ---
 

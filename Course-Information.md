@@ -2,7 +2,7 @@
 
 [Repository Guide](README.md) | [English](Course-Information.md) | [한국어](Course-Information.ko.md)
 
-> **Last Updated:** 2026-11-24
+> **Last Updated:** 2026-12-08
 
 ## Table of Contents
 
@@ -150,30 +150,6 @@
 | W14 | 6/3, 6/5 | Bash shell programming | ch08 리눅스의 부팅과 종료 (Linux Booting and Shutdown)<br>Homework 15. root Password Recovery |
 | W15 | 6/10, 6/12 | Basics of system administration | ch11 리눅스 유틸리티 이용하기 (Using Linux Utilities) |
 | W16 | 6/17, 6/19 | Final exam | Final exam<br>End of term |
-
-- The planned topics follow the weekly schedule of the syllabus, which planned week 1 as orientation and every other week except the exam weeks as lectures, practice, and discussion.
-- The schedule in the orientation slides followed the chapter order of the textbook: week 1 Linux installation and basic usage (Chapter 1), week 2 using directories and files (Chapter 2), week 3 document editing (Chapter 3), week 4 shell usage (Chapter 4), week 5 file access permission management (Chapter 5), week 6 process management (Chapter 6), week 7 file systems and disk management (Chapter 7), week 8 midterm exam, week 9 Linux booting and shutdown (Chapter 8), week 10 software management (Chapter 9), week 11 user management (Chapter 10), week 12 network configuration (Chapter 11), week 13 remote access and FTP (Chapter 12), week 14 DB server and web server (Chapter 13), week 15 NFS and Samba (Chapter 14), and week 16 final exam, and the slides noted that it could change as the course proceeded.
-- In practice, the course covered ch01 through ch07 in chapter order and then ch10 User Management, ch11 Bash Shell Programming, ch08 Linux Booting and Shutdown, and ch11 Using Linux Utilities, in that order. No lecture deck covers software management (Chapter 9), network configuration (Chapter 11), remote access and FTP (Chapter 12), DB server and web server (Chapter 13), or NFS and Samba (Chapter 14), which were planned in the orientation slides.
-- ch02 Using Directories and Files 2 was covered over weeks 3 and 4, and ch07 is split into two decks, File Systems and Disk Management (week 10) and Disk Management: RAID (week 11).
-- The midterm exam was held in week 8, and the final exam was held in week 16, which ended the term.
-- The lecture decks correspond to the units as follows. The units are listed in the [`Lecture-Notes` index](Lecture-Notes/README.md).
-  - `00.강의소개` (Course Introduction): [`Week01`](Lecture-Notes/Week01_Course-Introduction/)
-  - `ch01 리눅스 설치와 기본 사용법` (Linux Installation and Basic Usage): the Linux basics are organized in [`Week01`](Lecture-Notes/Week01_Course-Introduction/) and the terminal and command usage in [`Week06`](Lecture-Notes/Week06_Shell-Usage/). The VM and Ubuntu installation is lab environment setup material, so no lecture note was written for it, and it is described under the lab environment in [Section 2](#2-schedule-and-class-format).
-  - `ch02 디렉터리와 파일 사용법 (1)`, `(2)` (Using Directories and Files 1 and 2): [`Week03`](Lecture-Notes/Week03_Directory-and-File-Management-I/), [`Week04`](Lecture-Notes/Week04_Directory-and-File-Management-II/)
-  - `ch03 문서 편집` (Document Editing), `ch03 실습vi` (vi Lab): [`Week05`](Lecture-Notes/Week05_Vi-Editor/)
-  - `ch04 셸 사용법` (Shell Usage): [`Week06`](Lecture-Notes/Week06_Shell-Usage/)
-  - `ch05 파일 접근 권한 관리` (File Access Permission Management): [`Week07`](Lecture-Notes/Week07_File-Access-Permissions/)
-  - `ch06 프로세스 관리` (Process Management): [`Week09`](Lecture-Notes/Week09_Process-Management/)
-  - `ch07 파일 시스템과 디스크 관리` (File Systems and Disk Management): [`Week10`](Lecture-Notes/Week10_File-Systems/)
-  - `ch07 디스크 관리 RAID` (Disk Management: RAID): [`Week11`](Lecture-Notes/Week11_Disk-Management-and-RAID/)
-  - `ch10 사용자 관리` (User Management): [`Week12`](Lecture-Notes/Week12_User-Management/)
-  - `ch11 배시쉘 프로그래밍` (Bash Shell Programming): [`Week13`](Lecture-Notes/Week13_Bash-Shell-Programming/)
-  - `ch08 리눅스의 부팅과 종료` (Linux Booting and Shutdown): [`Week14`](Lecture-Notes/Week14_Boot-and-Shutdown/)
-  - `ch11 리눅스 유틸리티 이용하기` (Using Linux Utilities): [`Week15`](Lecture-Notes/Week15_Linux-Utilities/)
-- [`Ch09`](Lecture-Notes/Ch09_Software-Management/) covers Software Management (textbook Chapter 9) of week 10 in the orientation slides and learning file archive and compression commands of week 10 in the syllabus; the course did not teach these topics, so it is a supplementary unit.
-- [`Ch11`](Lecture-Notes/Ch11_Network-Configuration/) and [`Ch12`](Lecture-Notes/Ch12_Remote-Access-and-FTP/) cover Network Configuration (textbook Chapter 11) of week 12 and Remote Access and FTP (textbook Chapter 12) of week 13 in the orientation slides, and learning Internet and communication commands of week 11 in the syllabus; the course did not teach these topics, so they are supplementary units.
-- `(팁) 우분투 원격접속` (Tip: Remote Access to Ubuntu) describes how to find the IP address on Ubuntu with `ifconfig` or `ip addr` and connect from the macOS terminal with `ssh username@IP`, and its content is described under the lab environment in [Section 2](#2-schedule-and-class-format).
-- `실습숙제.배시쉘 프로그래밍` is the brief for Homework 14 (bash shell programming). Homework 14 asks for a bash shell script `user.sh`, run from a root shell as `./user.sh user.txt`, that creates accounts with the user names listed in `user.txt` (for example, `user01`, `user02`, `tmskim`, `u01`, `u02`) and, in each user's home directory, the folder `username.d1` with the empty files `1`, `2`, `3`, `4`, `5` and the folder `username.d2` with the empty files `a`, `b`, `c`, `d`, `e` (for example, `user01.d1` and `user01.d2`); the source code and the execution results are submitted as a ppt. The lab scripts based on the example script bundle of week 13 (`ex.sh`) and the lab file bundle of week 15 (`lab.util`) are in `Lab13` and `Lab15` of the [`Coursework` index](Coursework/README.md).
 
 ---
 
